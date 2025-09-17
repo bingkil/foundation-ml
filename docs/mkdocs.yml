@@ -1,0 +1,66 @@
+site_name: Foundation ML Documentation
+site_description: Foundation Machine Learning - A Cookiecutter Data Science Project
+site_author: Chris Prakoso
+
+# Repository information
+repo_url: https://github.com/yourusername/foundation-ml
+repo_name: foundation-ml
+
+# Configuration
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+
+# Navigation
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - User Guide:
+    - Project Structure: project-structure.md
+    - Data Pipeline: data-pipeline.md
+  - Reference:
+    - API Reference: api-reference.md
+    - Development Guide: development.md
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
+  - toc:
+      permalink: true
+
+# Extra
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/yourusername/foundation-ml
+  version:
+    provider: mike 
